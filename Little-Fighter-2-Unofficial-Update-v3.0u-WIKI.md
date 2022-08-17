@@ -15,7 +15,7 @@ There are several actually:
 * I would like to encourage the community to come together and realize the benefits of centralizing the development and updating of the original game, since its members still have interest in the game (both gamers and developers).
 * I just wanted to do what I wanted, as a hobby and self-therapy, within the time frame and opportunity, the combination of which would put me in a good mood. Also, as a child, I tried to make mods for LF2, and now, in some way, I closed this gestalt, even if what happened cannot be called a large project developed by the team.
 
-## So what has changed?
+## What has changed?
 ### In short
 The game now supports wide-screen and maintaining the aspect ratio; loads faster; overal feels more polished, comfortable and newbie-friendly.
 ### Wordily
@@ -23,5 +23,5 @@ The game now supports wide-screen and maintaining the aspect ratio; loads faster
 * Engine fixes
 * Design and UI fixes
 * "Addons" and "Mods" manual system/approach with customizability in mind was introduced
-* New tools and functions like "Spectator" and "Ratio Changer" characters or No-HP-Bars mode
+* New tools and functions like "Spectator" and "Ratio Changer" characters or No-HP-Bars mode were added
 * Guides and instructions included for playing both single- and multi- player modes
