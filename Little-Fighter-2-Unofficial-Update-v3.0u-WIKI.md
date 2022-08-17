@@ -10,7 +10,10 @@ You can call it a mod or compilation-update with various fixes and additions by 
 
 ## What is the purpose of this project?
 
-There are several actually.
+There are several actually:
 * The last time the original version of LF2 received an update was in 2009, and the main foundation for the development was laid back in the last century. As you can imagine, this almost certainly means that the game is outdated in one way or another. However, the game still has a small active community that has accumulated many fixes over the years. I wanted to make the original game better by making my own modern version, where all the vanilla-friendly fixes would be put together and my edits would be made.
 * I would like to encourage the community to come together and realize the benefits of centralizing the development and updating of the original game, since its members still have interest in the game (both gamers and developers).
-* I just wanted to do what I wanted, as a hobby, within the time frame and opportunity, the combination of which would put me in a good mood.
+* I just wanted to do what I wanted, as a hobby and self-therapy, within the time frame and opportunity, the combination of which would put me in a good mood.
+
+## So what has changed?
+In short: the game now supports wide-screen and maintaining the aspect ratio; loads faster; overal feels more polished, comfortable and newbie-friendly
