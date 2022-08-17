@@ -3,3 +3,14 @@
 Little Fighter 2 (LF2; [Chinese](https://en.wikipedia.org/wiki/Traditional_Chinese_characters): 小朋友齊打交2) is a Hong Kong [freeware](https://en.wikipedia.org/wiki/Freeware) [PC](https://en.wikipedia.org/wiki/Personal_computer) [fighting game](https://en.wikipedia.org/wiki/Fighting_game) for [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) and is the sequel to the game [Little Fighter](https://en.wikipedia.org/wiki/Little_Fighter). Little Fighter 2 was created by Marti Wong and Starsky Wong in 1999, and received a long series of updates.
 
 The game supports up to 4 human players on one computer and a total of 8 characters using online play or computer-controlled opponents. Characters are controlled using the keyboard or a gamepad. All keys can be custom set via a configuration menu.
+
+## What is Unofficial Update v3.0u?
+
+You can call it a mod or compilation-update with various fixes and additions by the community and author (Favoras) for the Little Fighter 2 game.
+
+## What is the purpose of this project?
+
+There are several actually.
+* The last time the original version of LF2 received an update was in 2009, and the main foundation for the development was laid back in the last century. As you can imagine, this almost certainly means that the game is outdated in one way or another. However, the game still has a small active community that has accumulated many fixes over the years. I wanted to make the original game better by making my own modern version, where all the vanilla-friendly fixes would be put together and my edits would be made.
+* I would like to encourage the community to come together and realize the benefits of centralizing the development and updating of the original game, since its members still have interest in the game (both gamers and developers).
+* I just wanted to do what I wanted, as a hobby, within the time frame and opportunity, the combination of which would put me in a good mood.
