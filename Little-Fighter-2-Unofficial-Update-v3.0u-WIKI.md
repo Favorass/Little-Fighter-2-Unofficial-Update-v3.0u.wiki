@@ -1,4 +1,4 @@
-#General questions
+# General questions
 
 ## What is "Little Fighter 2"?
 
