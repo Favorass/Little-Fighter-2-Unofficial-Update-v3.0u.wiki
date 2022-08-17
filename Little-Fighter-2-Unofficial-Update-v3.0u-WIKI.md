@@ -25,3 +25,9 @@ The game now supports wide-screen and maintaining the aspect ratio; loads faster
 * "Addons" and "Mods" manual system/approach with customizability in mind was introduced
 * New tools and functions like "Spectator" and "Ratio Changer" characters or No-HP-Bars mode were added
 * Guides and instructions included for playing both single- and multi- player modes
+
+***
+
+## Can I play this with my friends?
+Yes, you can. Instructions can be found in folder "_Instructions". 
+> Author's opinion: Play via Parsec, because original netcode is very old, and despite being kinda "fair" it's an absolutely unpleasant experience.
